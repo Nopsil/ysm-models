@@ -11,7 +11,8 @@
 ## 已发布模型 / Releases
 
 ### 1. 影之诗 · 雪华（Shadowverse - Sekka · 白衣和服 Q版）`v1.2b`
-- **直链下载 / Download**：前往 [Releases · sekka-v1.2b](https://github.com/Nopsil/ysm-models/releases/tag/sekka-v1.2b) 下载 `sekka_ysm_q.mxc` 或完整声明压缩包 `影之诗-雪华-YSM模型-免费自取严禁倒卖-v1.2b.zip`
+- **直链下载 / Download**：前往 [Releases · sekka-v1.2b](https://github.com/Nopsil/ysm-models/releases/tag/sekka-v1.2b) 下载 `sekka_ysm_q.mxc` 或完整声明压缩包
+- **前置模组 / Requirement**：必须先安装 **Yes Steve Model (YSM) 3.0+** 模组（原版 Minecraft 无法读取 `.mxc` 文件；实机测试环境：Minecraft 1.20.1 Forge + YSM 3.0）
 - **模型规格**：YSM 3.0 便携单文件（`.mxc`）、Q 版 3.6 头身、`height_scale = 0.86`、`91` 骨骼 / `2,420` 方块、自定义花弓与箭矢投射物
 - **内置表情与动作**：
   - `extra1`：含蓄微笑
@@ -23,12 +24,12 @@
 
 ---
 
-## 安装教程 / How to Install (Minecraft 1.20.1+ / YSM 3.0+)
+## 安装教程 / How to Install
 
-1. 确认游戏已安装 **Yes Steve Model (YSM) 3.0+** 模组。
+1. 确认游戏已安装 **Yes Steve Model (YSM) 3.0+** 模组（原版 MC 无法加载 `.mxc`）。
 2. 从 [Releases 页面](https://github.com/Nopsil/ysm-models/releases) 下载 `sekka_ysm_q.mxc`。
 3. 将 `sekka_ysm_q.mxc` 放入游戏目录下的 `.minecraft/ysm/custom/`（多实例启动器如 PrismLauncher 为对应实例的 `minecraft/ysm/custom/`）。
-4. 进入游戏按默认快捷键 `Alt + Y` 打开 YSM 选单，选择「影之诗·雪华」即可切换穿戴。
+4. 进入游戏默认按 `Alt + Y` 打开 YSM 模型界面选择「影之诗·雪华」，按 `Z` 打开动作/表情轮盘（如整合包修改了默认快捷键，可在游戏「控制 → 按键绑定」中搜索「是，史蒂夫模型」查看）。
 
 ---
 
