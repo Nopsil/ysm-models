@@ -1,0 +1,38 @@
+# Nopsil's Free Yes Steve Model (YSM 3.0) Models
+
+> **【免费开源 · 严禁倒卖】**
+> 本仓库内所有 YSM 模型均由 `@Nopsil` 原创免费公开发布，采用 `CC-BY-NC-SA-4.0` 协议。
+> **任何在闲鱼、淘宝、拼多多、付费 QQ 群或网盘收费售卖的行为均属违规倒卖！如您付费购买了本模型，请立即申请退款。**
+>
+> All YSM 3.0 models here are released **FREE** by `@Nopsil` under **CC-BY-NC-SA-4.0 (Non-Commercial)**. **DO NOT RESELL.**
+
+---
+
+## 已发布模型 / Releases
+
+### 1. 影之诗 · 雪华（Shadowverse - Sekka · 白衣和服 Q版）`v1.2b`
+- **直链下载 / Download**：前往 [Releases · sekka-v1.2b](https://github.com/Nopsil/ysm-models/releases/tag/sekka-v1.2b) 下载 `sekka_ysm_q.mxc` 或完整声明压缩包 `影之诗-雪华-YSM模型-免费自取严禁倒卖-v1.2b.zip`
+- **模型规格**：YSM 3.0 便携单文件（`.mxc`）、Q 版 3.6 头身、`height_scale = 0.86`、`91` 骨骼 / `2,420` 方块、自定义花弓与箭矢投射物
+- **内置表情与动作**：
+  - `extra1`：含蓄微笑
+  - `extra2`：闭眼静心
+  - `extra3`：惊讶
+  - `extra4`：狐尾摇摆
+  - `extra5`：持花弓礼
+- **SHA256 校验（`sekka_ysm_q.mxc`）**：`6f429fc96c6bc6e36dd7d5a0580182539f178b971030fc1339100637cbf070d2`
+
+---
+
+## 安装教程 / How to Install (Minecraft 1.20.1+ / YSM 3.0+)
+
+1. 确认游戏已安装 **Yes Steve Model (YSM) 3.0+** 模组。
+2. 从 [Releases 页面](https://github.com/Nopsil/ysm-models/releases) 下载 `sekka_ysm_q.mxc`。
+3. 将 `sekka_ysm_q.mxc` 放入游戏目录下的 `.minecraft/ysm/custom/`（多实例启动器如 PrismLauncher 为对应实例的 `minecraft/ysm/custom/`）。
+4. 进入游戏按默认快捷键 `Alt + Y` 打开 YSM 选单，选择「影之诗·雪华」即可切换穿戴。
+
+---
+
+## 版权与协议 / License & Credits
+
+- **模型协议**：[CC-BY-NC-SA-4.0](LICENSE)（署名-非商业性使用-相同方式共享 4.0，禁止任何商业使用与倒卖）。
+- **角色二创声明**：《影之诗》（Shadowverse）角色「雪华」原案版权归 `© Cygames, Inc.` 所有；本模型为非商业性粉丝二创作品。
