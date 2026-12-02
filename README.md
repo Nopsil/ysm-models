@@ -10,17 +10,20 @@
 
 ## 已发布模型 / Releases
 
-### 1. 影之诗 · 雪华（Shadowverse - Sekka · 白衣和服 Q版）`v1.2b`
-- **直链下载 / Download**：前往 [Releases · sekka-v1.2b](https://github.com/Nopsil/ysm-models/releases/tag/sekka-v1.2b) 下载 `sekka_ysm_q.mxc` 或完整声明压缩包
+### 1. 影之诗 · 雪华（Shadowverse - Sekka · 白衣和服 Q版）`v1.3`（Latest）
+- **直链下载 / Download**：前往 [Releases · sekka-v1.3](https://github.com/Nopsil/ysm-models/releases/tag/sekka-v1.3) 下载 `sekka_ysm_q.mxc` 或完整声明压缩包（历史版本 `v1.2b` 保留于 [sekka-v1.2b](https://github.com/Nopsil/ysm-models/releases/tag/sekka-v1.2b)）
 - **前置模组 / Requirement**：必须先安装 **Yes Steve Model (YSM) 3.0+** 模组（原版 Minecraft 无法读取 `.mxc` 文件；实机测试环境：Minecraft 1.20.1 Forge + YSM 3.0）
 - **模型规格**：YSM 3.0 便携单文件（`.mxc`）、Q 版 3.6 头身、`height_scale = 0.86`、`91` 骨骼 / `2,420` 方块、自定义花弓与箭矢投射物
-- **内置表情与动作**：
+- **内置表情与动作（`extra1`–`extra7`）**：
   - `extra1`：含蓄微笑
   - `extra2`：闭眼静心
   - `extra3`：惊讶
   - `extra4`：狐尾摇摆
   - `extra5`：持花弓礼
-- **SHA256 校验（`sekka_ysm_q.mxc`）**：`6f429fc96c6bc6e36dd7d5a0580182539f178b971030fc1339100637cbf070d2`
+  - `extra6`：进化觉醒（主战者 `3301` 对局进化蓄势爆发演出）
+  - `extra7`：抱尾坐姿（坐姿抱尾呼吸微笑）
+- **`v1.3` 物理与状态机升级**：全向二阶物理惯性（四片裙摆/垂帽/发结/花弓流苏 + 双马尾低头重力补偿）、站立待机自动触发抖耳微笑小动作（`idle_fidget`）、坐姿/潜行/跳跃/游泳/鞘翅/持剑挥剑袖摆防穿模优化
+- **SHA256 校验（`sekka_ysm_q.mxc` v1.3）**：`61cacf47830d2484a7ef5a5c6685e2f4097d73a522a1e2a2121f8a1f9f348d89`
 
 ---
 
