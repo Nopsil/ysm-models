@@ -12,6 +12,7 @@
 
 ### 1. 影之诗 · 雪华（Shadowverse - Sekka · 白衣和服 Q版）`v1.3`（Latest）
 - **直链下载 / Download**：前往 [Releases · sekka-v1.3](https://github.com/Nopsil/ysm-models/releases/tag/sekka-v1.3) 下载 `sekka_ysm_q.mxc` 或完整声明压缩包（历史版本 `v1.2b` 保留于 [sekka-v1.2b](https://github.com/Nopsil/ysm-models/releases/tag/sekka-v1.2b)）
+- **实机展示视频 / Showcase**：[Bilibili · BV1aZ1vzJEt6（雪夜社坛全实机演示）](https://www.bilibili.com/video/BV1aZ1vzJEt6/)
 - **前置模组 / Requirement**：必须先安装 **Yes Steve Model (YSM) 3.0+** 模组（原版 Minecraft 无法读取 `.mxc` 文件；实机测试环境：Minecraft 1.20.1 Forge + YSM 3.0）
 - **模型规格**：YSM 3.0 便携单文件（`.mxc`）、Q 版 3.6 头身、`height_scale = 0.86`、`91` 骨骼 / `2,420` 方块、自定义花弓与箭矢投射物
 - **内置表情与动作（`extra1`–`extra7`）**：
